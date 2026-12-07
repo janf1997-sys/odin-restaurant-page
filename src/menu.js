@@ -40,7 +40,6 @@ function createMenuItem(item) {
 
 export function loadMenu() {
   const content = document.getElementById('content');
-  content.replaceChildren();
 
   const h1 = document.createElement('h1');
   h1.textContent = 'Menu';

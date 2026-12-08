@@ -10,7 +10,7 @@ Part of [The Odin Project](https://www.theodinproject.com/paths/full-stack-javas
 
 ![Project Preview](src/assets/img/preview.png)
 
-> **Live Demo:** [View Live Site](https://janf1997-sys.github.io/restaurant-page/)
+> **Live Demo:** [View Live Site](https://janf1997-sys.github.io/odin-restaurant-page/)
 
 ---
 

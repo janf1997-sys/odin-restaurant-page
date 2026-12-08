@@ -46,7 +46,16 @@ function createHours(item) {
 export function loadAbout() {
   const content = document.getElementById('content');
 
-  const hoursContainer = document.createElement('div');
+  const aboutContainer = document.createElement('article');
+  aboutContainer.classList.add('about-us');
+  const aboutUsTitle = document.createElement('h3');
+  aboutUsTitle.textContent = 'About Us';
+  const text = document.createElement('p');
+  text.classList.add('about-text');
+  text.textContent =
+    'All our dishes are 100% vegan. Our chef takes inspiration from all around the world to create his dishes.';
+  aboutContainer.append(aboutUsTitle, text);
+  const hoursContainer = document.createElement('article');
   hoursContainer.classList.add('about-hours');
   const title = document.createElement('h3');
   title.textContent = 'Opening Hours';
@@ -56,5 +65,5 @@ export function loadAbout() {
     hoursContainer.appendChild(createHours(item));
   });
 
-  content.append(hoursContainer);
+  content.append(hoursContainer, aboutContainer);
 }

@@ -1,3 +1,22 @@
+:root {
+  --bg-page: #f5f6f2;
+  --bg-header: #ebede6;
+  --bg-card: #fff;
+
+  --text-main: #1c2820;
+  --text-heading: #0f1a14;
+  --text-muted: #526356;
+
+  --border: #d4dad2;
+  --border-card: #e2e6e0;
+
+  --btn-bg: #243e2e;
+  --btn-text: #f5f6f2;
+  --btn-hover: #1b3023;
+
+  --accent: #c28b52;
+}
+
 * {
   margin: 0;
   padding: 0;

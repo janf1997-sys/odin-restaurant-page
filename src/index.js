@@ -3,26 +3,20 @@ import { loadHome } from './initial-load.js';
 import { loadMenu } from './menu.js';
 import { loadAbout } from './about.js';
 
-const home = document.querySelector('.home');
-const menu = document.querySelector('.menu');
-const about = document.querySelector('.about');
+const nav = document.querySelector('.header-nav');
+const tabs = {
+  home: loadHome,
+  menu: loadMenu,
+  about: loadAbout,
+};
 
 loadHome();
 
-home.addEventListener('click', () => {
-  const content = document.getElementById('content');
+nav.addEventListener('click', e => {
+  if (e.target.tagName != 'BUTTON') {
+    return;
+  }
+  const content = document.querySelector('#content');
   content.replaceChildren();
-  loadHome();
-});
-
-menu.addEventListener('click', () => {
-  const content = document.getElementById('content');
-  content.replaceChildren();
-  loadMenu();
-});
-
-about.addEventListener('click', () => {
-  const content = document.getElementById('content');
-  content.replaceChildren();
-  loadAbout();
+  tabs[e.target.dataset.tab]?.();
 });

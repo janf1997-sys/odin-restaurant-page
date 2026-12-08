@@ -44,7 +44,7 @@ export function loadMenu() {
   const h1 = document.createElement('h1');
   h1.textContent = 'Menu';
 
-  const menuContainer = document.createElement('div');
+  const menuContainer = document.createElement('section');
   menuContainer.classList.add('menu-container');
 
   menuItems.forEach(item => {

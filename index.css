@@ -1,0 +1,211 @@
+/*!****************************!*\
+  !*** css ./src/styles.css ***!
+  \****************************/
+:root {
+  --bg-page: #f5f6f2;
+  --bg-header: #ebede6;
+  --bg-card: #fff;
+
+  --text-main: #1c2820;
+  --text-heading: #0f1a14;
+  --text-muted: #526356;
+
+  --border: #d4dad2;
+  --border-card: #e2e6e0;
+
+  --btn-bg: #243e2e;
+  --btn-text: #f5f6f2;
+  --btn-hover: #1b3023;
+
+  --accent: #c28b52;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url(9792f72954a047453422.woff2);
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Oswald';
+  src: url(71bbacaad2d44f860138.woff2);
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+}
+main {
+  display: flex;
+  justify-content: center;
+  background-color: var(--bg-header);
+  min-height: 100vh;
+  color: var(--text-main);
+}
+
+header {
+  background-color: var(--bg-header);
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 16px;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all ease-in 0.1s;
+}
+
+button:hover {
+  background-color: var(--btn-hover);
+  transform: scale(1.1);
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+#content {
+  background-color: var(--bg-page);
+  display: flex;
+  gap: 64px;
+  flex-direction: column;
+  padding: 32px 64px;
+  align-items: center;
+  width: 50%;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 2px;
+  color: var(--text-heading);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+h3 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--text-heading);
+  letter-spacing: 1.5px;
+}
+
+/*!***************************!*\
+  !*** css ./src/about.css ***!
+  \***************************/
+.about-hours,
+.about-us {
+  background-color: var(--bg-card);
+  padding: 16px;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.hour-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 8px 32px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.about-text {
+  font-weight: 500;
+}
+
+/*!**************************!*\
+  !*** css ./src/home.css ***!
+  \**************************/
+figure {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin-inline: auto;
+  gap: 8px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 63% 37% 76% 24% / 24% 81% 19% 76%;
+  box-shadow:
+    0 4px 10px rgba(28, 40, 32, 0.05),
+    0 12px 24px rgba(28, 40, 32, 0.08),
+    0 24px 48px rgba(28, 40, 32, 0.12);
+}
+
+figcaption {
+  text-align: left;
+  width: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+
+.subtitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/*!**************************!*\
+  !*** css ./src/menu.css ***!
+  \**************************/
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  font-size: 2rem;
+  background-color: var(--bg-card);
+  width: 100%;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}
+
+.menu-item-title,
+.menu-item-price {
+  color: var(--text-main);
+}
+
+.menu-item-description {
+  color: var(--text-muted);
+}
+
+.menu-item-price {
+  font-weight: 600;
+}
+

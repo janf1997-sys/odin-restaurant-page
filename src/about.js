@@ -1,30 +1,30 @@
 const hours = [
   {
-    day: 'Monday',
+    day: 'Monday:',
     open: '09:00 - 19:00',
   },
   {
-    day: 'Tuesday',
-    open: 'closed',
+    day: 'Tuesday:',
+    open: 'Closed',
   },
   {
-    day: 'Wednesday',
+    day: 'Wednesday:',
     open: '11:30 - 19:00',
   },
   {
-    day: 'Thursday',
+    day: 'Thursday:',
     open: '09:00 - 19:00',
   },
   {
-    day: 'Friday',
+    day: 'Friday:',
     open: '11:30 - 21:00',
   },
   {
-    day: 'Saturday',
+    day: 'Saturday:',
     open: '11:30 - 22:00',
   },
   {
-    day: 'Sunday',
+    day: 'Sunday:',
     open: '15:00 - 22:00',
   },
 ];

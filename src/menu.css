@@ -4,6 +4,7 @@
   gap: 32px;
   font-size: 2rem;
   background-color: var(--bg-card);
+  width: 100%;
 }
 
 .menu-item {
@@ -20,10 +21,6 @@
 
 .menu-item-description {
   color: var(--text-muted);
-}
-
-.menu-item-title {
-  font-family: 'Oswald', sans-serif;
 }
 
 .menu-item-price {

@@ -21,7 +21,7 @@ export default {
         type: 'asset/resource',
       },
       {
-        test: /\.(woff|wpff2|eot|ttf|otf)$/i,
+        test: /\.(woff|woff2|eot|ttf|otf)$/i,
         type: 'asset/resource',
       },
     ],

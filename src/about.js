@@ -65,5 +65,8 @@ export function loadAbout() {
     hoursContainer.appendChild(createHours(item));
   });
 
-  content.append(hoursContainer, aboutContainer);
+  const h1 = document.createElement('h1');
+  h1.textContent = 'Get to know us';
+
+  content.append(h1, hoursContainer, aboutContainer);
 }

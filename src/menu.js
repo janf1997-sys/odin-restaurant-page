@@ -14,7 +14,7 @@ const menuItems = [
   {
     name: 'Fried Rice',
     price: '18.00 CHF',
-    description: 'freshly pan fryed rice with vegetables and tofu or tempeh',
+    description: 'Freshly pan fryed rice with vegetables and tofu or tempeh',
   },
 ];
 
@@ -34,7 +34,7 @@ function createMenuItem(item) {
   desc.classList.add('menu-item-description');
   desc.textContent = item.description;
 
-  card.append(title, price, desc);
+  card.append(title, desc, price);
   return card;
 }
 
